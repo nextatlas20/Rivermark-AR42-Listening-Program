@@ -1,0 +1,17 @@
+{
+  "release_id": "AR-42",
+  "archive_name": "Rivermark Listening Room Archive",
+  "published_at": "2026-03-17T10:00:00Z",
+  "theme_order": ["harbor", "work", "celebration"],
+  "duration_budget_minutes": 30,
+  "clip_count": 10,
+  "eligible_count": 5,
+  "rejected_count": 5,
+  "programmed_count": 3,
+  "unprogrammed_count": 2,
+  "programmed_duration_minutes": 22,
+  "remaining_minutes": 8,
+  "clip_audit": [],
+  "program": [],
+  "unprogrammed": []
+}
